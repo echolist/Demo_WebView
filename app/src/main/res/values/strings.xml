@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Demo WebView</string>
+    <string name="news">News</string>
+    <string name="home">Home</string>
+    <string name="bn_calendar">BN Calendar</string>
+    <string name="lunch_menu">Lunch Menu</string>
+    <string name="menu">Menu</string>
+</resources>
